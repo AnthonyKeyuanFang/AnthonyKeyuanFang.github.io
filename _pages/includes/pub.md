@@ -2,6 +2,18 @@
 # 📝 Publications
 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EAAI 2027</div><img src='images/eaai2027.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Can social media analytics unveil the loss and subsequent effects of road collisions? Evidence from 34 million tweets in New York City](https://www.sciencedirect.com/science/article/pii/S0952197626031891) 
+- Identified drawbacks of traditional physical traffic sensors and pointed out that prior social‑media traffic studies overlooked fine‑grained crash loss and subsequent collision‑induced impacts, with little granular validation against official police crash datasets.
+- **Academic Impact**: Developed a ChatGPT‑augmented BERT‑CNN multi‑task framework for extracting road‑collision loss and subsequent‑effect information, validated on 34‑million New York City tweets and official motor‑vehicle collision records with spatiotemporal correlation and spatiotemporal clustering.
+- **Industry Impact**: Confirmed social‑media’s complementary value for capturing moderate injuries and vehicle damage, uncovered district‑varied secondary traffic disruptions and provides targeted road‑safety suggestions for transport authorities; advances social‑sensing methodologies for urban traffic safety research.
+</div>
+</div>
+
+
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">JMA 2026</div><img src='images/jma2025.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
