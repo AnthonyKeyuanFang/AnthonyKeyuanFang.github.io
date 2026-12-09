@@ -1,5 +1,5 @@
 # 🔥 News
-- *2026.12*: 🎉 One paper is accepted by [Engineering Applications of Artificial Intelligence, SSCI Q1 Top, IF = 9.0](https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence)
+- *2026.12*: 🎉 One paper is accepted by [Engineering Applications of Artificial Intelligence (SSCI Q1 Top, IF = 9.0)](https://www.sciencedirect.com/science/article/pii/S0952197626031891?via%3Dihub#d1e945)
 - *2026.10*: 🎉 One social science grant is permitted
 - *2026.09*: 🎉 Happy to serve as Social Science Expert in Guangdong Province
 - *2026.08*: 🎉 One paper on Recommendation Algorithms is accepted by [Journal of Chinese Information Processing](http://jcip.cipsc.org.cn/)
